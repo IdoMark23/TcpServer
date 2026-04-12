@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+
+# Visual Studio database/cache
+*.VC.db
+*.opendb
+*.ipch
+
+# Optional: CMake/cache if ever created
+CMakeFiles/
+CMakeCache.txt
